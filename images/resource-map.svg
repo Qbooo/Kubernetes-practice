@@ -1,0 +1,55 @@
+<svg width="1000" height="1020" viewBox="0 0 1000 1020" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="1000" height="1020" rx="0" fill="white" stroke="white" stroke-width="0"/>
+<defs>
+  <marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#7C3AED"/></marker>
+  <marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#2563EB"/></marker>
+  <marker id="acoral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#DC2626"/></marker>
+  <marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#16A34A"/></marker>
+  <marker id="aamber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#D97706"/></marker>
+  <marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#6B7280"/></marker>
+  <marker id="ateal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#0D9488"/></marker>
+</defs>
+  <text x="500" y="26" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="30" fill="#111827">배포된 Kubernetes 리소스 구조</text>
+  <rect x="330" y="63" width="340" height="50" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="3"/>
+  <text x="500" y="88" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="22" fill="#374151">외부 사용자 (curl / 브라우저)</text>
+  <line x1="500" y1="116" x2="500" y2="166" stroke="#6B7280" stroke-width="3" marker-end="url(#agray)"/>
+  <text x="508" y="141" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#374151">NodePort :31949</text>
+  <rect x="280" y="183" width="440" height="74" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/>
+  <text x="500" y="206" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="23" fill="#4C1D95">Ingress : empapp-ingress</text>
+  <text x="500" y="234" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="18" fill="#4C1D95">경로 /emp → empapp-svc 로 라우팅</text>
+  <line x1="500" y1="260" x2="500" y2="310" stroke="#7C3AED" stroke-width="3" marker-end="url(#apurple)"/>
+  <rect x="280" y="323" width="440" height="74" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/>
+  <text x="500" y="346" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="23" fill="#1E3A8A">Service : empapp-svc</text>
+  <text x="500" y="374" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="18" fill="#1E3A8A">ClusterIP  |  포트 80 : 8081</text>
+  <path d="M500,400 L500,436 L280,436 L280,472" fill="none" stroke="#2563EB" stroke-width="3" marker-end="url(#ablue)"/>
+  <path d="M500,400 L500,436 L720,436 L720,472" fill="none" stroke="#2563EB" stroke-width="3" marker-end="url(#ablue)"/>
+  <rect x="175" y="475" width="210" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="280" y="496" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#7F1D1D">Pod : Spring Boot</text>
+  <text x="280" y="524" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">server02</text>
+  <rect x="615" y="475" width="210" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="720" y="496" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#7F1D1D">Pod : Spring Boot</text>
+  <text x="720" y="524" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">server03</text>
+  <path d="M280,548 L280,580 L500,580 L500,610" fill="none" stroke="#DC2626" stroke-width="3" marker-end="url(#acoral)"/>
+  <path d="M720,548 L720,580 L500,580 L500,610" fill="none" stroke="#DC2626" stroke-width="3" marker-end="url(#acoral)"/>
+  <text x="514" y="570" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">JDBC 접속</text>
+  <rect x="260" y="613" width="480" height="74" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/>
+  <text x="500" y="636" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="23" fill="#1E3A8A">Service : mysqldb</text>
+  <text x="500" y="664" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="18" fill="#1E3A8A">ClusterIP  |  포트 3306  |  외부 노출 없음</text>
+  <line x1="500" y1="690" x2="500" y2="752" stroke="#2563EB" stroke-width="3" marker-end="url(#ablue)"/>
+  <rect x="390" y="755" width="220" height="70" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <text x="500" y="776" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="23" fill="#14532D">Pod : MySQL 8.0</text>
+  <text x="500" y="804" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="18" fill="#14532D">server03</text>
+  <line x1="500" y1="828" x2="500" y2="881" stroke="#16A34A" stroke-width="3" marker-end="url(#agreen)"/>
+  <rect x="260" y="884" width="480" height="52" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <text x="500" y="910" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#78350F">PVC : mysql-pvc  (2Gi)  —  영구 데이터 저장</text>
+  <rect x="35" y="475" width="120" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="95" y="496" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#7F1D1D">Secret</text>
+  <text x="95" y="524" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">DB 비밀번호</text>
+  <line x1="159" y1="510" x2="171" y2="510" stroke="#DC2626" stroke-width="2" marker-end="url(#acoral)"/>
+  <text x="165" y="490" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">주입</text>
+  <rect x="840" y="755" width="130" height="70" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <text x="905" y="776" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#78350F">ConfigMap</text>
+  <text x="905" y="804" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#78350F">init.sql 마운트</text>
+  <line x1="614" y1="790" x2="836" y2="790" stroke="#D97706" stroke-width="2" marker-end="url(#aamber)"/>
+  <text x="725" y="770" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#78350F">마운트</text>
+</svg>

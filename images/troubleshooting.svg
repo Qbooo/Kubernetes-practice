@@ -1,0 +1,50 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="1200" height="520" rx="0" fill="white" stroke="white" stroke-width="0"/>
+<defs>
+  <marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#7C3AED"/></marker>
+  <marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#2563EB"/></marker>
+  <marker id="acoral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#DC2626"/></marker>
+  <marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#16A34A"/></marker>
+  <marker id="aamber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#D97706"/></marker>
+  <marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#6B7280"/></marker>
+  <marker id="ateal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><polygon points="0,0 10,5 0,10" fill="#0D9488"/></marker>
+</defs>
+  <text x="600" y="42" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="34" fill="#111827">트러블슈팅 : Calico CrashLoopBackOff</text>
+  <text x="54" y="80" text-anchor="start" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="23" fill="#7F1D1D">원인</text>
+  <rect x="38" y="265" width="1124" height="2" rx="0" fill="#E5E7EB" stroke="#E5E7EB" stroke-width="0"/>
+  <text x="54" y="292" text-anchor="start" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="23" fill="#14532D">해결</text>
+  <rect x="81" y="128" width="240" height="100" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="201" y="164" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#7F1D1D">/ etc/hosts 비어있음</text>
+  <text x="201" y="192" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">server02, server03</text>
+  <rect x="347" y="128" width="240" height="100" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="467" y="155" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#7F1D1D">localhost를 8.8.8.8에</text>
+  <text x="467" y="179" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#7F1D1D">조회 시도</text>
+  <text x="467" y="202" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">외부 DNS 조회 실패</text>
+  <rect x="613" y="128" width="240" height="100" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="733" y="155" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#7F1D1D">Calico</text>
+  <text x="733" y="179" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#7F1D1D">CrashLoopBackOff</text>
+  <text x="733" y="202" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">Pod 간 네트워크 불통</text>
+  <rect x="879" y="128" width="240" height="100" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="999" y="164" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#7F1D1D">mysqldb DNS 조회 실패</text>
+  <text x="999" y="192" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#7F1D1D">UnknownHostException</text>
+  <line x1="325" y1="178" x2="343" y2="178" stroke="#DC2626" stroke-width="3" marker-end="url(#acoral)"/>
+  <line x1="591" y1="178" x2="609" y2="178" stroke="#DC2626" stroke-width="3" marker-end="url(#acoral)"/>
+  <line x1="857" y1="178" x2="875" y2="178" stroke="#DC2626" stroke-width="3" marker-end="url(#acoral)"/>
+  <rect x="81" y="340" width="240" height="100" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <text x="201" y="376" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#14532D">/etc/hosts 복구</text>
+  <text x="201" y="404" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#14532D">localhost 항목 추가</text>
+  <rect x="347" y="340" width="240" height="100" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <text x="467" y="376" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="21" fill="#14532D">calico-node 재시작</text>
+  <text x="467" y="404" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#14532D">kubectl rollout restart</text>
+  <rect x="613" y="340" width="240" height="100" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <text x="733" y="367" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#14532D">calico-node 3개</text>
+  <text x="733" y="391" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#14532D">Running</text>
+  <text x="733" y="414" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#14532D">네트워크 정상화</text>
+  <rect x="879" y="340" width="240" height="100" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <text x="999" y="376" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="20" fill="#14532D">Spring Boot 정상 기동</text>
+  <text x="999" y="404" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="17" fill="#14532D">mysqldb 접속 성공</text>
+  <line x1="325" y1="390" x2="343" y2="390" stroke="#16A34A" stroke-width="3" marker-end="url(#agreen)"/>
+  <line x1="591" y1="390" x2="609" y2="390" stroke="#16A34A" stroke-width="3" marker-end="url(#agreen)"/>
+  <line x1="857" y1="390" x2="875" y2="390" stroke="#16A34A" stroke-width="3" marker-end="url(#agreen)"/>
+  <text x="600" y="484" text-anchor="middle" dominant-baseline="central" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#9CA3AF">핵심 원인 : VM 생성 시 /etc/hosts 가 비어있어 Calico 헬스체크가 외부 DNS 를 조회하다 실패</text>
+</svg>
